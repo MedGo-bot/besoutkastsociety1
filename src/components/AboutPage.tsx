@@ -39,10 +39,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onBack }) => {
             </div>
             <div className="lg:col-span-8 lg:pl-12 border-l border-gold/20">
               <p className="text-2xl md:text-3xl font-serif italic text-burgundy/80 leading-relaxed">
-                Bes Outkast Society is not merely a publication; it is a sanctuary for the discerning, a laboratory for persuasion, and a chronicle of distinction.
+                Our mantra, "For the love of the dare" represents our passion for the people, places, and ideas that exist beyond the ordinary
+                 </p>
+                The Creators who challenge convention.
+                 </p>
               </p>
               <p className="mt-8 text-lg text-charcoal/70 leading-relaxed font-body">
-                Established in 2003, we have spent over two decades documenting the intersection of culture, strategy, and the extreme. Our mission is to provide the "Intel" necessary for navigating a world that demands both grit and grace.
+                , and the extreme. Our mission is to provide the "Intel" necessary for navigating a world that demands both grit and grace.
               </p>
             </div>
           </motion.section>
