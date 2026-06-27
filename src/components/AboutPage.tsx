@@ -39,16 +39,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onBack }) => {
             </div>
             <div className="lg:col-span-8 lg:pl-12 border-l border-gold/20">
               <p className="text-2xl md:text-3xl font-serif italic text-burgundy/80 leading-relaxed">
-                Our mantra, "For the love of the dare" represents our passion for the people, places, and ideas that exist beyond the ordinary
-                 </p>
-                The Creators who challenge convention.
-                The athletes who push limits
-                The explores who seek the unknown
-                The brands that represent craftsmanship, performance, and Culture.
+                Our mantra, "For the love of the dare" represents our passion for the people, places, and ideas that exist beyond the ordinary,The Creators who challenge convention. The athletes who push limits. The explores who seek the unknown. The brands that represent craftsmanship, performance, and Culture.
                  </p>
               <p className="mt-8 text-lg text-charcoal/70 leading-relaxed font-body">
-                Establish in 2003, at the dawn of the internet age, Bes Outkast Society began with a simple belief: The world belong to those willing to explore
-                beyond what is expected.
+                Establish in 2003, at the dawn of the internet age, Bes Outkast Society began with a simple belief: The world belong to those willing to explore beyond what is expected.
               </p>
             </div>
           </motion.section>
