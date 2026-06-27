@@ -42,10 +42,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onBack }) => {
                 Our mantra, "For the love of the dare" represents our passion for the people, places, and ideas that exist beyond the ordinary
                  </p>
                 The Creators who challenge convention.
+                The athletes who push limits
+                The explores who seek the unknown
+                The brands that represent craftsmanship, performance, and Culture.
                  </p>
-              </p>
               <p className="mt-8 text-lg text-charcoal/70 leading-relaxed font-body">
-                , and the extreme. Our mission is to provide the "Intel" necessary for navigating a world that demands both grit and grace.
+                Establish in 2003, at the dawn of the internet age, Bes Outkast Society began with a simple belief: The world belong to those willing to explore
+                beyond what is expected.
               </p>
             </div>
           </motion.section>
@@ -71,14 +74,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onBack }) => {
                 <span className="text-4xl font-serif italic text-gold/40">01</span>
                 <h3 className="vogue-label text-burgundy tracking-[0.2em] font-bold">Dependability</h3>
                 <p className="text-sm text-charcoal/70 leading-relaxed italic">
-                  We value the private briefing over the public spectacle. Our most potent insights are reserved for the Inner Square.
+                  Because true luxury is not only about what you own. It is what you experience.
                 </p>
               </div>
               <div className="space-y-4">
                 <span className="text-4xl font-serif italic text-gold/40">02</span>
                 <h3 className="vogue-label text-burgundy tracking-[0.2em] font-bold">Distinction</h3>
                 <p className="text-sm text-charcoal/70 leading-relaxed italic">
-                  In every endeavor, we seek the mark of quality. Mediocrity is the only unforgivable sin in the Society.
+                  Bes Outkast Society is a celebration of those who refuse the ordinary and contiunue searching for what comes next.
                 </p>
               </div>
               <div className="space-y-4">
