@@ -393,7 +393,7 @@ export default function App() {
               initial={{ scale: 0.9, opacity: 0, y: 20 }}
               animate={{ scale: 1, opacity: 1, y: 0 }}
               exit={{ scale: 0.9, opacity: 0, y: 20 }}
-              className="bg-cream max-w-md w-full p-12 relative shadow-2xl border-l border-gold"
+              className="bg-cream max-w-xl w-full p-8 sm:p-12 relative shadow-2xl border-l border-gold"
             >
               <button 
                 onClick={() => setShowNewsletter(false)}
@@ -410,13 +410,16 @@ export default function App() {
                   Love Letter from the Editor-in-Chief, Ms. Wilson. <br /> Join the Bes Outkast Society briefing.
                 </p>
 
-                <div className="space-y-4">
-                  <button 
-                    onClick={() => { setShowNewsletter(false); handleViewChange('inner-square'); }}
-                    className="block w-full bg-burgundy text-white py-4 vogue-label hover:bg-gold transition-colors text-center no-underline"
-                  >
-                    Secure Access
-                  </button>
+                <div className="flex justify-center">
+                  <iframe
+                    src="https://besoutkastsociety.substack.com/embed"
+                    width="480"
+                    height="320"
+                    style={{ border: '1px solid #EEE', background: 'white', maxWidth: '100%' }}
+                    frameBorder="0"
+                    scrolling="no"
+                    title="Bes Outkast Society Substack Subscribe"
+                  />
                 </div>
               </div>
             </motion.div>
@@ -491,4 +494,3 @@ export default function App() {
     </div>
   );
 }
-
