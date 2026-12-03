@@ -14,6 +14,15 @@ export default function App() {
   const [showNewsletter, setShowNewsletter] = useState(false);
   const [showSitemap, setShowSitemap] = useState(false);
 
+  const closeNewsletter = () => {
+    setShowNewsletter(false);
+    try {
+      sessionStorage.setItem('newsletterDismissed', 'true');
+    } catch {
+      // Ignore storage restrictions in private/sandboxed contexts
+    }
+  };
+
   const handleViewChange = (view: 'home' | 'about' | 'inner-square') => {
     setCurrentView(view);
     if (view === 'about') {
@@ -45,14 +54,23 @@ export default function App() {
     if (path === '/about') setCurrentView('about');
     else if (path === '/inner-square') setCurrentView('inner-square');
 
-    const timer = setTimeout(() => {
-      setShowNewsletter(true);
-    }, 5000);
+    let alreadyDismissed = false;
+    try {
+      alreadyDismissed = sessionStorage.getItem('newsletterDismissed') === 'true';
+    } catch {
+      alreadyDismissed = false;
+    }
+
+    const timer = alreadyDismissed
+      ? undefined
+      : setTimeout(() => {
+          setShowNewsletter(true);
+        }, 5000);
 
     return () => {
       window.removeEventListener('scroll', handleScroll);
       window.removeEventListener('popstate', handlePopState);
-      clearTimeout(timer);
+      if (timer) clearTimeout(timer);
     };
   }, []);
 
@@ -396,7 +414,7 @@ export default function App() {
               className="bg-cream max-w-xl w-full p-8 sm:p-12 max-h-[90vh] overflow-y-auto relative shadow-2xl border-l border-gold"
             >
               <button 
-                onClick={() => setShowNewsletter(false)}
+                onClick={closeNewsletter}
                 className="absolute top-6 right-6 text-burgundy hover:text-gold transition-colors"
               >
                 <X className="w-6 h-6" />
