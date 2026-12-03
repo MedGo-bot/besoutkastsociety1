@@ -337,7 +337,7 @@ export default function App() {
                       A premium concierge gateway to extreme performance, high culture, and visionary leadership.
                     </p>
                     <a 
-                      href="https://besoutkastsociety.substack.com" 
+                      href="https://besoutkastsociety.substack.com/subscribe" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 bg-gold text-burgundy px-6 py-3 vogue-label hover:bg-cream hover:text-burgundy transition-all no-underline font-bold"
@@ -387,13 +387,13 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-charcoal/60 backdrop-blur-md"
+            className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-charcoal/75"
           >
             <motion.div
-              initial={{ scale: 0.9, opacity: 0, y: 20 }}
+              initial={{ scale: 0.95, opacity: 0, y: 16 }}
               animate={{ scale: 1, opacity: 1, y: 0 }}
-              exit={{ scale: 0.9, opacity: 0, y: 20 }}
-              className="bg-cream max-w-xl w-full p-8 sm:p-12 relative shadow-2xl border-l border-gold"
+              exit={{ scale: 0.95, opacity: 0, y: 16 }}
+              className="bg-cream max-w-xl w-full p-8 sm:p-12 max-h-[90vh] overflow-y-auto relative shadow-2xl border-l border-gold"
             >
               <button 
                 onClick={() => setShowNewsletter(false)}
@@ -410,7 +410,7 @@ export default function App() {
                   Love Letter from the Editor-in-Chief, Ms. Wilson. <br /> Join the Bes Outkast Society briefing.
                 </p>
 
-                <div className="flex justify-center">
+                <div className="flex justify-center mb-6">
                   <iframe
                     src="https://besoutkastsociety.substack.com/embed"
                     width="480"
@@ -421,6 +421,16 @@ export default function App() {
                     title="Bes Outkast Society Substack Subscribe"
                   />
                 </div>
+
+                <a
+                  href="https://besoutkastsociety.substack.com/subscribe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 w-full bg-burgundy text-white py-4 vogue-label hover:bg-gold transition-colors text-center no-underline"
+                >
+                  Open Direct Substack Subscribe Page
+                  <ExternalLink className="w-4 h-4" />
+                </a>
               </div>
             </motion.div>
           </motion.div>
